@@ -81,7 +81,28 @@ MonoBehaviour:
       - rid: 6204054871458971675
       - rid: 6204054871458971676
     m_RuntimeSettings:
-      m_List: []
+      m_List:
+      - rid: 1924031411000705024
+      - rid: 1924031411000705025
+      - rid: 1924031411000705027
+      - rid: 1924031411000705032
+      - rid: 1924031411000705034
+      - rid: 1924031411000705036
+      - rid: 1924031411000705040
+      - rid: 1924031411000705044
+      - rid: 6204054871458971651
+      - rid: 6204054871458971652
+      - rid: 6204054871458971657
+      - rid: 6204054871458971659
+      - rid: 6204054871458971660
+      - rid: 6204054871458971661
+      - rid: 6204054871458971662
+      - rid: 6204054871458971663
+      - rid: 6204054871458971667
+      - rid: 6204054871458971672
+      - rid: 6204054871458971674
+      - rid: 6204054871458971675
+      - rid: 6204054871458971676
   m_AssetVersion: 14
   m_ObsoleteDefaultVolumeProfile: {fileID: 0}
   m_RenderingLayerNames:
@@ -188,7 +209,9 @@ MonoBehaviour:
       type: {class: Shadow2DGeometrySettings, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
         m_Version: 0
-        m_Generators: []
+        m_Generators:
+        - rid: 6204054871458971687
+        - rid: 6204054871458971688
         m_GeometryVersion: 0
     - rid: 6204054871458971652
       type: {class: URPLightFalloffSettings, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
@@ -443,6 +466,12 @@ MonoBehaviour:
       data:
         m_Version: 0
         m_reactiveMaskPS: {fileID: 4800000, guid: a32e79e9a0e86a14894684c864a169a3, type: 3}
+    - rid: 6204054871458971687
+      type: {class: LegacyShadowGeometryGenerator, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data: 
+    - rid: 6204054871458971688
+      type: {class: SoftShadowGeometryGenerator, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data: 
     - rid: 8017917036045271152
       type: {class: UniversalRenderPipelineEditorShaders, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
